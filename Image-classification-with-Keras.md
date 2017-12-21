@@ -26,5 +26,5 @@ faas-cli deploy --image faas-santa-detector --name faas-santa-detector
 ```
 
 ```
-curl localhost:8080/function/faas-santa-detector -d @../data/examples/santa_01.png
+curl localhost:8080/function/faas-santa-detector --data-binary @../data/examples/santa_01.png
 ```
