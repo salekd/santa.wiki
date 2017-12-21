@@ -1,9 +1,6 @@
+A more ambitious goal is to use **transfer learning** to turn a pre-trained **SSD MobileNet v1** model into a Santa detector. The inspiration for doing this comes from this excellent blog post by Dat Tran
+https://towardsdatascience.com/how-to-train-your-own-object-detector-with-tensorflows-object-detector-api-bec72ecfe1d9
 
-* https://www.pyimagesearch.com/2017/12/18/keras-deep-learning-raspberry-pi/
-* https://towardsdatascience.com/how-to-train-your-own-object-detector-with-tensorflows-object-detector-api-bec72ecfe1d9
-
-* https://www.pyimagesearch.com/2017/12/11/image-classification-with-keras-and-deep-learning/
-* https://www.pyimagesearch.com/2017/12/04/how-to-create-a-deep-learning-dataset-using-google-images/
 
 * https://github.com/tensorflow/models/blob/master/research/object_detection/g3doc/using_your_own_dataset.md
 * https://github.com/tensorflow/models/blob/master/research/object_detection/dataset_tools/create_pascal_tf_record.py
