@@ -36,3 +36,4 @@ docker tag faas-santa-detector $DOCKER_ID_USER/faas-santa-detector
 docker push $DOCKER_ID_USER/faas-santa-detector
 ```
 
+https://hub.docker.com/r/salekd/faas-santa-detector/
