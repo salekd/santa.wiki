@@ -1,5 +1,10 @@
 This section describes how to build a simple image classifier in Keras
 
+* https://www.pyimagesearch.com/2017/12/18/keras-deep-learning-raspberry-pi/
+* https://www.pyimagesearch.com/2017/12/11/image-classification-with-keras-and-deep-learning/
+* https://www.pyimagesearch.com/2017/12/04/how-to-create-a-deep-learning-dataset-using-google-images/
+
+
 https://blog.keras.io/building-powerful-image-classification-models-using-very-little-data.html
 https://gist.github.com/fchollet/0830affa1f7f19fd47b06d4cf89ed44d
 
