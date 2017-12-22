@@ -12,7 +12,7 @@ ImageDataGenerator is able to infinitely read data in batches from a directory. 
 * https://gist.github.com/fchollet/0830affa1f7f19fd47b06d4cf89ed44d
 * https://keras.io/preprocessing/image/
 
-Following the Keras documentation, I decided to use the model from there, a simple stack of 3 convolution layers with a ReLU activation and followed by max-pooling layers. This is very similar to the architectures that Yann LeCun advocated in the 1990s for image classification. However, I recommend reading the documentation further where a transfer learning based on a pre-trained **VGG16** model is described.
+Following the Keras documentation, I decided to use the model from there, a simple stack of 3 convolution layers with a ReLU activation and followed by max-pooling layers. This is very similar to the architectures that Yann LeCun advocated in the 1990s for image classification. However, I recommend reading the documentation further where a transfer learning based on a pre-trained VGG16 model is described.
 
 Train a model:
 
