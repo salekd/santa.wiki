@@ -1,5 +1,4 @@
 This section describes how to build and deploy a microservice for detecting Santa. The solution is based on **OpenFaaS**, an open-source package for serveless functions as a service.
-
 https://www.openfaas.com/
 
 The function used here classifies images based on the Keras model described here:
