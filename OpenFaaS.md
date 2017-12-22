@@ -70,7 +70,7 @@ will return the following results, respectively.
 
 
 ***
-### Integrate with a security camera
+### Integratation with a security camera
 
 The new serverless function can be easily integrated with my other project, the Raspberry Pi smart security camera. https://github.com/salekd/rpizero_smart_camera3
 
