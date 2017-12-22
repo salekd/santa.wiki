@@ -71,9 +71,9 @@ will return the following results, respectively.
 ***
 ### Integratation with a security camera
 
-The new serverless function can be easily integrated with my other project, the Raspberry Pi smart security camera. https://github.com/salekd/rpizero_smart_camera3
+The new serverless function can be easily integrated with my other project, the Raspberry Pi smart security camera. In this way, you are for sure not going to miss Santa when he comes during Christmas! https://github.com/salekd/rpizero_smart_camera3
 
-In this way, you are for sure not going to miss Santa when he comes during Christmas. The smart security camera uses the **Motion** software to execute the `process_last_photo.sh` script when a motion is detected. The following change in this script is needed in order to get a record of timestamps, image file names and detected tags (Santa or not-Santa) in a text file.
+The smart security camera uses the **Motion** software to execute the `process_last_photo.sh` script when a motion is detected. The following change in this script is needed in order to get a record of timestamps, image file names and detected tags (Santa or not-Santa) in a text file.
 
 ```
 @@ -1,7 +1,8 @@
