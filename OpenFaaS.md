@@ -66,3 +66,24 @@ will return the following results, respectively.
 {"detected_objects": [{"score": 1.0000, "class": "santa"}, {"score": 0.0000, "class": "not_santa"}]}
 {"detected_objects": [{"score": 0.0053, "class": "santa"}, {"score": 0.9947, "class": "not_santa"}]}
 ```
+
+
+
+***
+### Integrate with a security camera
+
+The new serverless function can be easily integrated with my other project, the Raspberry Pi smart security camera. https://github.com/salekd/rpizero_smart_camera3
+
+In this way, you are for sure not going to miss Santa when he comes during Christmas. The smart security camera uses the **Motion** software to execute the `process_last_photo.sh` script when a motion is detected. The following change in this script is needed in order to get a record of timestamps, image file names and detected tags (Santa or not-Santa) in a text file.
+
+```
+@@ -1,7 +1,8 @@
+ #!/bin/bash
+ export img_dir=/home/pi/motion
+ export last_file=`(cd $img_dir; ls -rt *jpg | tail -n 1)`
+ curl 192.168.2.2:8080/async-function/faas-mobilenet \
+     -d "$(echo -n '{"filename": "'; echo -n $last_file; echo -n '", "image_data": "'; base64 $img_dir/$last_file | tr -d '\n'; echo '"}')" \
+     -H "X-Callback-Url: http://192.168.2.2:8080/function/faas-s3-email"
++{ date; echo $last_file; curl 192.168.2.2:8080/function/faas-santa-detector --data-binary @$img_dir/$last_file } | tee -a santa.txt
+ rm -f $img_dir/$last_file
+```
