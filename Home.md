@@ -1,10 +1,11 @@
 # Santa detector
 
-If you do not want to miss Santa during Christmas, this is the solution for you. This repository shows how to build a Santa detector based on the following key components:
+* https://github.com/salekd/santa/wiki/Image-classification-with-Keras
+* https://github.com/salekd/santa/wiki/OpenFaaS
 
-* use a deep learning model in **Keras** for image recognition,
-* use a serverless function deployed by **OpenFaaS**.
+* https://github.com/salekd/santa/wiki/Transfer-learning
 
-The installation procedure is documented here https://github.com/salekd/santa/wiki
+* https://www.pyimagesearch.com/2017/12/18/keras-deep-learning-raspberry-pi/
+* https://www.pyimagesearch.com/2017/12/11/image-classification-with-keras-and-deep-learning/
 
 ![](https://github.com/salekd/santa/blob/master/data/examples/santa_01.png)
