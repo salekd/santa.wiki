@@ -3,7 +3,7 @@ This section describes how to build a simple image classifier in **Keras** to de
 
 
 ***
-### Dataset
+### Prepare a dataset
 
 The first step is to get a dataset for training. I used directly the dataset provided by Adrian Rosebrock from his tutorial here:
 https://www.pyimagesearch.com/2017/12/18/keras-deep-learning-raspberry-pi/
