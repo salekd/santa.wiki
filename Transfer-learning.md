@@ -1,8 +1,9 @@
 A more ambitious goal is to use **transfer learning** to turn a pre-trained **SSD MobileNet v1** model into a Santa detector.
 
 The inspiration for doing this comes from the excellent blog post by Dat Tran below. In this post, Dat follows the instructions from the **TensorFlow Object Detection API** documentation to recognise custom objects.
-
 https://towardsdatascience.com/how-to-train-your-own-object-detector-with-tensorflows-object-detector-api-bec72ecfe1d9
+
+**Although I managed to train a new model using transfer learning, it does not perform well due to an insufficient dataset. Gathering and annotating images is a time-consuming task and in the end I only decided to test the instructions on a handful of images.**
 
 
 
