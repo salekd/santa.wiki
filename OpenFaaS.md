@@ -36,7 +36,7 @@ and deploy.
 faas-cli deploy --image faas-santa-detector --name faas-santa-detector
 ```
 
-The image can be uploaded to Docker Cloud.
+The image can be uploaded to Docker Hub.
 
 ```
 export DOCKER_ID_USER="salekd"
