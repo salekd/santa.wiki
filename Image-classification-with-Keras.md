@@ -37,4 +37,4 @@ python detect_santa.py data/examples/santa_01.png
 python detect_santa.py data/examples/manhattan.png
 ```
 
-I recommend reading the documentation further where a transfer learning based on a pre-trained VGG16 model is described. Such examples are also shown in this repository, see https://github.com/salekd/santa/blob/master/train_santa_model_vgg_bottleneck.py and https://github.com/salekd/santa/blob/master/train_santa_model_vgg.py
+I recommend reading the documentation further where transfer learning based on a pre-trained VGG16 model is described. Such examples also take place in this repository, see https://github.com/salekd/santa/blob/master/train_santa_model_vgg_bottleneck.py and https://github.com/salekd/santa/blob/master/train_santa_model_vgg.py
