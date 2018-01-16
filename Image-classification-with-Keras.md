@@ -22,7 +22,7 @@ ImageDataGenerator is able to infinitely read data in batches from a directory. 
 ***
 ### Build a model
 
-Following the Keras documentation, I decided to use the model from there, a simple stack of 3 convolution layers with a ReLU activation and followed by max-pooling layers. This is very similar to the architectures that Yann LeCun advocated in the 1990s for image classification. However, I recommend reading the documentation further where a transfer learning based on a pre-trained VGG16 model is described.
+Following the Keras documentation, I decided to use the model from there, a simple stack of 3 convolution layers with a ReLU activation and followed by max-pooling layers. This is very similar to the architectures that Yann LeCun advocated in the 1990s for image classification.
 
 Train a model:
 
@@ -36,3 +36,5 @@ Test detecting Santa and not-Santa:
 python detect_santa.py data/examples/santa_01.png
 python detect_santa.py data/examples/manhattan.png
 ```
+
+I recommend reading the documentation further where a transfer learning based on a pre-trained VGG16 model is described. Such examples are also shown in this repository, see https://github.com/salekd/santa/blob/master/train_santa_model_vgg_bottleneck.py and https://github.com/salekd/santa/blob/master/train_santa_model_vgg.py
